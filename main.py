@@ -1,4 +1,4 @@
-"""Late-to-work excuse, first draft so it can be said to a manager.
+"""Late-to-work excuse, revised so it can be said to a manager.
 
 Ridiculous but believable: the cat is senior management and the
 meeting cannot start without its approval. One line, under the
